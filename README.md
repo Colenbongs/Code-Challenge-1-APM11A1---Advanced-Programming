@@ -13,7 +13,7 @@
 
 ---
 
-## 👥 Team Members - Group F (7 Members)
+## 👥 Team Members - Group J (7 Members)
 
 | 🆔 Student Number | 👤 Name | 🎯 Role |
 |------------------|--------|---------|
